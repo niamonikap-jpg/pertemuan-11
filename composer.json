@@ -1,0 +1,12 @@
+{
+    "name": "nia-monika-putri/pbo-pertemuan-11",
+    "description": "Lab Sheet Pertemuan 11 - Basis Data Berorientasi Objek dengan PDO (Nia Monika Putri - 24.24.029898)",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.0"
+    }
+}
